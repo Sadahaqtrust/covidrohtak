@@ -10,7 +10,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Validate static page
-        run: python3 - <<PY
+        run: |
+          python3 - <<PY
           from pathlib import Path
           page = Path("index.html").read_text(encoding="utf-8")
           required = ["<!doctype html>", "lang=\"hi\"", "रोहतक कोविड सहायता केंद्र"]
