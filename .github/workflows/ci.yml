@@ -1,0 +1,21 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate static page
+        run: python3 - <<PY
+          from pathlib import Path
+          page = Path("index.html").read_text(encoding="utf-8")
+          required = ["<!doctype html>", "lang=\"hi\"", "रोहतक कोविड सहायता केंद्र"]
+          missing = [item for item in required if item not in page]
+          if missing:
+              raise SystemExit(f"missing required content: {missing}")
+          print("static page validation passed")
+          PY
