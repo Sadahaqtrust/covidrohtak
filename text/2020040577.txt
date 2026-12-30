@@ -1,0 +1,430 @@
+=== Page 1 ===
+Sr No Full Name
+Contact No
+Address
+No. of staff
+members
+1
+Dr. Ajay Chauhan
+8950444515
+Chauhan Clinic,Old Sabzi Mandi Chowk,Near Hisar Road,Rohtak
+2
+2
+Dr. Amit Batra
+9896516014
+Darshan clinic shop no. 24-25 indira market rohtak
+2
+3
+Dr. Amit Kumar
+9416051645
+Sonu Anorectal Disease Cure Clinic, Near Gau Shala Prem Nagar, Janta Colony, Rohtak
+2
+4
+Dr. Amrit
+9467713101
+Dawar house, Bohar, Rohtak
+1
+5
+Dr. Anil Dhingra
+9813291544
+Dhingra Clinic,Shop No.7,Indra Market,Rohtak
+1
+6
+Dr. Anisha
+9896051717
+Takkar clinic, Labour Chowk, Rohtak
+2
+7
+Dr. Anita Kundu
+9466076452
+Shri Ram Hospital,1881,Sec 1 Rohtak
+2
+8
+Dr. Ashok Bhutani
+9896250755
+Near Jat Dharamshala,Jind Road,Rohtak
+2
+9
+Dr. Ashok Kaushik
+9896513534
+Bhawna Hospital, Rohtak Road, Kharkhoda Distt., Sonipat
+2
+10
+Dr. Baby Bhardwaj
+8053963279
+Arogya Clinic, Indira Colony, Rohtak
+2
+11
+Dr. Baldev Raj Soni
+9896340434
+C2-Sector 1, Rohtak & Soni Clinic, Purana Bazar, Gandhi Camp, Rohtak
+2
+12
+Dr. Bharat Rattan Aneja
+9416855252
+Shivam Clinic,Salara Mohalla,Rohtak
+4
+13
+Dr. Bijender Kaushik
+9992226633
+Asstt. Prof.,Gaur Brahman Ayurvedic College, Rohtak
+2
+14
+Dr. Bijender Singh Kundu
+9255123415
+Shri Ram Hospital,1881,Sec 1 Rohtak
+2
+15
+Dr. D.S. Mor
+9416370751
+Manu Hospital, Sukhpura Chowk, Rohtak
+2
+16
+Dr. Dalmia
+9896490825
+Khowal Clinic ,Gaukaran Road Near Gaukaran Police Chowki, Rohtak 124001
+1
+17
+Dr. Deepak Bhardwaj
+7206460577
+RMO, Advanta Super Speciality Hospital,Rohtak
+0
+18
+Dr. Devender Verma
+9466232330
+Verma Clinic, Sunariya Chowk, Rohtak
+1
+19
+Dr. Devender Kumar
+9812353700
+Dr. Jaswant Singh Clinic, VPO-Anwal
+2
+20
+Dr. JP Goyal
+9416259461
+Goyal Hospital,Near Old Sabzi Mandi,Rohtak
+4
+21
+Dr. Ved Satyaprakash Arya
+8059799539
+Nadi Ved Kaya Club, Delhi Bypass, Rohtak
+2
+22
+Dr. Kiran Dhankar
+9466202658
+Dhankar Clinic, Sunariya Chowk, Rohtak
+2
+23
+Dr. Kiran Soni
+9896396211
+Soni Clinic, Purana Bazar, Gandhi Camp, Rohtak
+2
+24
+Dr. Kush Bhardwaj
+9466547795
+Arogya Clinic,Indira Colony,Rohtak
+1
+25
+Dr. Luv Bhardwaj
+9253393839
+Arogya Clinic,Sanjay Colony near Gandhi Kustha Aashram,Rohtak
+1
+26
+Dr. Madhulika
+9050535505
+Aatha clinic, Sukhpura chowk, Rohtak
+1
+27
+Dr. Manisha
+9034656227
+Srishti Hospital,Suncity Sec 35,Rohtak
+1
+28
+Dr. Minakshi Khatkar
+9813323844
+Khatkar Clinic,Ram Gopal Colony,Rohtak
+2
+29
+Dr. Mohinder Kumar Bondwal
+9466236009
+Om Clinic,Shivaji Colony Chowk,Kath Mandi,Rohtak
+2
+30
+Dr. Nafisa Mujawar
+8295121635
+Nafisa Clinic Gauhana Adda chowk Opposite chaudhry petrol pump Rohtak
+2
+31
+Dr. Neeru Manchanda
+9992768593
+Manchanda Clinic, Meham Road, Lakhanmajra,Rohtak
+1
+32
+Dr. Parveen Kumar
+9466236842
+House no 78 type 3 revenue colony rohtak. Permanent address vpo mokhra
+1
+33
+Dr. Poonam Rohila
+9416080057
+Poonam Clinic, Sunariyan Chowk, Circular Road, Rohtak
+2
+34
+Dr. Prabhash Gulia
+9416775308
+Naveen Hospital,Sukhpura Chowk,Gohana Road,Rohtak
+1
+35
+Dr. Prahlad Kumar Bansal
+9416810462
+Bansal Clinic, Sonepat Stand, Rohtak
+2
+
+=== Page 2 ===
+36
+Dr. Pratibha Sharma
+9468307318
+Sharma Hospital, Sunarian Chowk, Rohtak
+1
+37
+Dr. Rajeev Dhamija
+9896740409
+Rajeev Hospital Baliana,Rohtak
+2
+38
+Dr. Rajeev Manchanda
+9416517500
+Arpit Manchanda Clinic, Opp Old Sadar Police Station,Mata Darwaza,Rohtak
+2
+39
+Dr. Rajesh Dua
+9896121392
+124, Subhash Nagar, Rohtak
+1
+40
+Dr. Rajesh Saini
+7015977931
+Gora Clinic,Sukhpura Chowk,Rohtak
+2
+41
+Dr. Rajesh Sharma
+8168081021
+Sharma Hospital, Sunariyan Chowk, Rohtak
+2
+42
+Dr. Rajiv Arora
+9050605071
+Takkar Clinic,Labour Chowk,Rohtak
+3
+43
+Dr. Rajiv Sachdeva
+9813086980
+Bhuvan clinic Opp. E. S.I . Dispensary Near Old Housing Board Colony, Rohtak
+2
+44
+Dr. Ramesh Satija
+9355614372
+Main Gohana Adda,Rohtak
+4
+45
+Dr. Rekha
+7015196912
+Suresh Clinic,Kamla Nagar,Rohtak
+1
+46
+Dr. Rishi Prakash Mudgil
+9728124937
+Mudgil Health Care,VPO Janjarwas,Dadri
+2
+47
+Dr. Sandeep Shobhran
+9466531682
+Daksha Clinic,Teak Nagar,Kath Mandi,Rohtak
+0
+48
+Dr. Sandeep Vasan
+9466626519
+Sandeep Clinic, #176, Old Housing Board Colony, Rohtak
+2
+49
+Dr. Sangeet Kumar Acharya
+9896087877
+Acharya Hospital behind gaur college Roop nagar Rohtak
+3
+50
+Dr. Sangeeta Manchanda
+7015716397
+Arpit Manchanda Clinic. Opp old Sadar Police station, near Mata Darwaza, Rohtak
+1
+51
+Dr. Sanjay Aghi
+9812283792
+HNo. 1733 Sector 1,Rohtak
+1
+52
+Dr. Sanjay Dua
+9812430026
+Dua Hospital, Bus Stand, Madina, Rohtak
+2
+53
+Dr. Sanjay Jakhar
+9896066211
+728/28 C/O Jakhar hospital Opp. Sheela Cineplex Sonipat Road, Rohtak
+2
+54
+Dr. Sanjeev Madaan
+9416337041
+Approach Road,Rly Station,Rohtak
+2
+55
+Dr. Satyapal Singh
+9255537679
+615/20 Prem Nagar, Behind Police Line, Rohtak
+2
+56
+Dr. Seema Phaugat
+8168648304
+Satyam Clinic,Jhajjar Chungi,Rohtak
+2
+57
+Dr. Shashi Dua
+9466075798
+124, Subhash Nagar, Rohtak
+0
+58
+Dr. Sheenu Sharma
+9034664189
+Brahm Shakti Clinic,Shivaji Colony Chowk,Rohtak
+2
+59
+Dr. Sidharth Nandal
+9812445317
+Sidharth Clinic, Labor Chowk, Rohtak
+1
+60
+Dr. SK Arya
+9728991000
+Shiv Baba Skin and Piles Care Centre
+3
+61
+Dr. Sudhesh Mohan Kaushish
+9416048633
+Bhagwati Clinic,Hari Singh Colony,Sunarian Road,Rohtak
+1
+62
+Dr. Suman Mor
+9416381094
+Manu Hospital, Sukhpura Chowk, Rohtak
+2
+63
+Dr. Suman Pehal
+9255151561
+Baba Balakpuri dispensary, circular road, Rohtak
+0
+64
+Dr. Sunder Lal Garg
+9416855553
+Gupta Clinic, Approach Road, Rohtak
+2
+65
+Dr. Sunder Singh
+9812288880
+Dr Jaswant Clinic,Anwal,Rohtak
+2
+66
+Dr. Sunil Khatkar
+9813358844
+Viswas Hospital,Jind Road,Lakhan Majra(Rohtak)
+4
+67
+Dr. Sunil Saini
+9255112178
+Saini Clinic Near Gaur college, Rohtak
+1
+68
+Dr. Sunil Varma
+9812306780
+Anand Bwaseer Hospital,Gohana Road,Rohtak
+1
+69
+Dr. Sunita Jakhar
+9996318945
+Jakhar Hospital, Opp. Sheela Cineplex, Sonepat Road,Rohtak
+2
+70
+Dr. Sunita Magu
+9813171387
+Magu Clinic. Bhagat Singh Market.Circular Road.Rohtak
+2
+71
+Dr. Surender Kumar
+8295412349
+Shubham Hospital,Shop no.52,Sec 2 Market,Rohtak
+1
+
+=== Page 3 ===
+72
+Dr. Sushil Arya
+9034867987
+Arya Hospial, Circular Road, Near Sunariyan Chowk, Rohtak
+2
+73
+Dr. Tanuj Kumar Kaushik
+9911014188
+#807 Gali No.5,Uttam Vihar behind New Bus Stand,Rohtak
+0
+74
+Dr. Tarun Gulati
+9255413043
+Sai Skin Clinic, Main Gohana Adda, Rohtak
+2
+75
+Dr. Taruna Sachdeva
+9671920929
+Bhuvan clinic Opp. E. S.I . Dispensary Near Old Housing Board Colony, Rohtak
+2
+76
+Dr. Usha Kiran Gulia
+9466465704
+Navjeevan Hospital, Sukhpura Chowk, Gohana road, Rohtak
+1
+77
+Dr. V. Jawahar Sharma
+9896059930
+Sunarian Chowk,Rohtak
+3
+78
+Dr. Ved parkash satija
+9896498491
+Satija Clinic,Near Purani Sabzi Mandi,Police Chowki,Rohtak
+3
+79
+Dr. Vibha Pruthi
+9034542024
+Human Care Clinic, DLF Colony, Rohtak
+3
+80
+Dr. Vimmi Pruthi
+9896846954
+Shri Ram trust Dharamshala, Near Old Bus Stand, Rohtak
+2
+81
+Dr. Virender Chawla
+9896125270
+Chawla Clinic, Railway Road, Rohtak
+6
+82
+Dr. VK Tyagi
+9992402881
+Gupta Clinic Opp.Police Line, Rohtak
+2
+83
+Dr Dinesh Tawanr
+9812585858
+labour Chkowk Rohtak
+2
+84
+Dr Dhiman
+9255467729
+Jhajjar Chungi Rohtak
+2
