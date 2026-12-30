@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>रोहतक कोविड सहायता केंद्र | Rohtak COVID-19 Orders and Documents</title>
 <link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
 </head>
 <body>
 <header class="top">
@@ -14,10 +15,14 @@
     <select id="file" aria-label="Filter by file"></select>
   </form>
   <p id="status" class="status" aria-live="polite">Loading...</p>
+  <p class="foot">Text extracted from PDFs published on rohtak.gov.in. Oldest first. Scanned PDFs were read with Hindi and English OCR, so some words may be misread. Each file also has its own page under pages/.</p>
 </header>
-<main id="list"></main>
-<div id="sentinel"></div>
-<footer class="foot">Text extracted from PDFs published on rohtak.gov.in. Oldest first. Scanned PDFs were read with Hindi and English OCR, so some words may be misread. Each file also has its own page under pages/.</footer>
-<script src="app.js"></script>
+  <main>
+    <section>
+      <div id="list"></div>
+      <div id="sentinel"></div>
+    </section>
+  </main>
+  <footer><div class="wrap">यह पृष्ठ सामान्य सूचना के लिए है।<br>अंतिम अद्यतन: ३० दिसंबर २०२६</div></footer>
 </body>
 </html>
